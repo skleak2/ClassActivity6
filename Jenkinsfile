@@ -4,17 +4,17 @@ pipeline {
   stages {
     stage('Build') {
       steps {
-        echo 'GitHub Project Building Completed'
+        echo 'Build Step Completed...'
       }
     }
     stage('Test') {
       steps {
-        echo 'GitHub All Test Passed'
+        echo 'Test Passed...'
       }
     }
     stage('Deploy') {
       steps {
-        echo 'GitHub Deployment Done'
+        echo 'Deployment Completed...'
       }
     }
   }
